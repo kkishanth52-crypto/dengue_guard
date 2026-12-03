@@ -61,4 +61,4 @@ test/logic_test.dart        unit tests
 - Weekly reminder repeats every 7 days after it is switched on.
 
 ## Repository
-GitHub: <add your repository link here>
+GitHub: https://github.com/kkishanth52-crypto/dengue_guard
